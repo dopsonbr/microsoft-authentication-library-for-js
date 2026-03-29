@@ -25,7 +25,7 @@
   "dependencies": {
     "@azure/msal-browser": "file:../../../lib/msal-browser",
     "@babel/runtime": "^7.10.4",
-    "express": "^4.17.1",
+    "express": "^4.22.1",
     "fs": "0.0.1-security",
     "morgan": "^1.10.0",
     "path": "^0.12.7",
@@ -41,7 +41,7 @@
     "shelljs": "^0.8.4",
     "ts-loader": "^8.0.0",
     "typescript": "^3.9.6",
-    "webpack": "^4.43.0",
+    "webpack": "^5.105.4",
     "webpack-cli": "^3.3.12"
   }
 }
