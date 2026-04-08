@@ -13,6 +13,6 @@
   "license": "MIT",
   "dependencies": {
     "@azure/msal-node": "file:../../../../lib/msal-node",
-    "express": "^4.17.1"
+    "express": "^4.22.1"
   }
 }
